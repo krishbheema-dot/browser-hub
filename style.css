@@ -1,0 +1,199 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #101114;
+    color: #f1f3f5;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.browser {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-bar {
+    height: 55px;
+    background: #191a20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    border-bottom: 1px solid #303139;
+}
+
+.brand {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.status {
+    color: #999;
+    font-size: 13px;
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 12px 18px;
+    background: #202127;
+    border-bottom: 1px solid #34353c;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    color: white;
+    background: #34363f;
+    border-radius: 8px;
+    padding: 11px 15px;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #50535f;
+}
+
+#addressForm {
+    flex: 1;
+    display: flex;
+    background: #101114;
+    border: 1px solid #454752;
+    border-radius: 25px;
+    padding: 4px;
+    margin-left: 8px;
+}
+
+input {
+    background: transparent;
+    color: white;
+    border: none;
+    outline: none;
+    padding: 10px 15px;
+    font-size: 15px;
+    width: 100%;
+}
+
+#addressForm button,
+#homeSearch button {
+    background: #5965ed;
+    border-radius: 22px;
+}
+
+#addressForm button:hover,
+#homeSearch button:hover {
+    background: #707bff;
+}
+
+#content {
+    flex: 1;
+    min-height: 0;
+}
+
+.home-page {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.home-page h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 15px;
+}
+
+.home-page p {
+    color: #a5a6b0;
+    margin-bottom: 30px;
+}
+
+#homeSearch {
+    display: flex;
+    width: min(600px, 90%);
+    background: #202127;
+    border: 1px solid #454752;
+    border-radius: 30px;
+    padding: 6px;
+}
+
+.shortcuts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.shortcuts button {
+    padding: 16px 23px;
+    background: #242630;
+    border: 1px solid #3a3c47;
+}
+
+.notice {
+    background: #252630;
+    color: #ccc;
+    padding: 12px;
+    text-align: center;
+    font-size: 13px;
+}
+
+.notice a {
+    color: #8993ff;
+    margin-left: 8px;
+}
+
+#sitePage {
+    height: 75vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#browserFrame {
+    flex: 1;
+    width: 100%;
+    border: none;
+    background: white;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #777;
+    font-size: 12px;
+    background: #191a20;
+}
+
+@media (max-width: 600px) {
+    .top-bar {
+        padding: 0 12px;
+    }
+
+    .status {
+        display: none;
+    }
+
+    .toolbar {
+        gap: 5px;
+        padding: 10px;
+    }
+
+    .toolbar button {
+        padding: 10px;
+    }
+
+    .home-page h1 {
+        font-size: 30px;
+    }
+}
