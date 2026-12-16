@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browser Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="browser">
+
+    <header class="top-bar">
+        <div class="brand">🌐 Browser Hub</div>
+        <div class="status">Your web, your space</div>
+    </header>
+
+    <nav class="toolbar">
+        <button id="back">←</button>
+        <button id="forward">→</button>
+        <button id="reload">↻</button>
+        <button id="home">⌂</button>
+
+        <form id="addressForm">
+            <input id="address" type="text"
+                placeholder="Search Google or enter a website">
+            <button type="submit">Go</button>
+        </form>
+    </nav>
+
+    <main id="content">
+        <section id="homePage" class="home-page">
+            <h1>Where do you want to go?</h1>
+            <p>Search the web or open a website.</p>
+
+            <form id="homeSearch">
+                <input id="homeInput"
+                    placeholder="Search or enter a website">
+                <button type="submit">Search</button>
+            </form>
+
+            <div class="shortcuts">
+                <button data-url="https://www.youtube.com">▶ YouTube</button>
+                <button data-url="https://www.google.com">🔎 Google</button>
+                <button data-url="https://www.wikipedia.org">📚 Wikipedia</button>
+            </div>
+        </section>
+
+        <section id="sitePage" hidden>
+            <div class="notice">
+                Some websites block being displayed inside other websites.
+                <a id="openExternal" target="_blank"
+                    rel="noopener noreferrer">Open this website in a new tab</a>
+            </div>
+            <iframe id="browserFrame"
+                title="Website viewing area"
+                sandbox="allow-forms allow-scripts allow-same-origin allow-popups"
+                referrerpolicy="strict-origin-when-cross-origin">
+            </iframe>
+        </section>
+    </main>
+
+    <footer>Browser Hub · Your web experience</footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
